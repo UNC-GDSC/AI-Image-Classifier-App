@@ -1,0 +1,110 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, #8b5cf6 100%);
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.App-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.App-header .subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  opacity: 0.9;
+}
+
+.App-main {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.error-message {
+  background: var(--surface);
+  border: 2px solid var(--error-color);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.error-message p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--error-color);
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  border: 4px solid var(--surface-light);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.App-footer {
+  background: var(--surface);
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+}
+
+.App-footer p {
+  margin: 8px 0;
+  color: var(--text-secondary);
+}
+
+.App-footer strong {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.App-footer .tech-stack {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .App-header h1 {
+    font-size: 2rem;
+  }
+
+  .App-header .subtitle {
+    font-size: 1rem;
+  }
+
+  .App-main {
+    padding: 20px 10px;
+  }
+}
